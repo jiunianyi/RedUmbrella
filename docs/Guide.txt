@@ -1,10 +1,10 @@
-﻿红伞 2.2.0  |  ChatGPT 桌面版个性化
+﻿红伞 2.2.1  |  ChatGPT 桌面版个性化
 Windows 10 1809 及以上版本和 Windows 11，x64
 
 初次使用
 安装包文件的下载位置由浏览器或下载工具控制。下载时使用「另存为」可自行指定文件夹。
 1. 如果旧版红伞正在运行，请先右键托盘图标，选择「退出红伞」或旧版的「停用背景」。
-2. 运行安装包，在「选择目标位置」页点「浏览」选择安装文件夹，也可以输入路径。在最后的确认页核对路径后再安装。升级时默认沿用旧目录。建议勾选「登录 Windows 时在托盘运行红伞」，这样每次开机后都能使用原来的 ChatGPT 图标。也可以取消勾选，以后从开始菜单打开红伞。
+2. 运行安装包，在「选择目标位置」页点「浏览」选择安装文件夹，也可以输入路径。在最后的确认页核对路径后再安装。升级时默认沿用旧目录。建议勾选「登录 Windows 时在托盘运行红伞」，方便从官方托盘图标唤回 ChatGPT 时显示动画。也可以取消勾选，以后从开始菜单打开红伞。
 3. 安装完成后打开红伞。首次安装聊天背景和启动动画都为空，开关关闭。从 2.x 升级时会保留自己选择的素材和设置。
 4. 点击任务栏右侧的红伞图标打开面板。图标可能收在 ∧ 里。点选对应页面，将一个本地文件拖入预览区，或点击「选择文件」。读取成功后只开启这一项，另一项保持原样。
 5. 面板上的雨夜红伞插画只在未选择文件时显示。顶部的绿点表示检测到 ChatGPT 主窗口。已选文件的预览会显示文件名、格式，以及尺寸或时长。
@@ -17,10 +17,12 @@ Windows 10 1809 及以上版本和 Windows 11，x64
 • 关闭开关可保留文件选择。「清空」会停用该功能并移除选择，源文件不受影响。
 
 启动动画
-• ChatGPT 开着时，选好文件点「完成」，即可在 ChatGPT 窗口里试播一次。可以通过「最近使用」在最多 5 个文件之间切换。视频原声初始关闭，需要时自行开启。
-• 要在主窗口出现前播放，请在安装时勾选「备份现有 ChatGPT 桌面图标」，也可右键红伞托盘图标，勾选「桌面图标优先播放动画」。需要个人桌面上已有名为 ChatGPT 的官方应用快捷方式。原文件保存在 %LOCALAPPDATA%\RedUmbrella\ChatGPT.original.lnk。取消勾选可还原，卸载会尝试自动还原。
+• 选择文件后，点击「完成」只会保存和收起面板。想立即试播，请用「窗口内预览」或「预览」。可以通过「最近使用」在最多 5 个文件之间切换。视频原声初始关闭，需要时自行开启。
+• 桌面优先播放已默认开启，无需在安装时勾选。选好启动素材并启用后，红伞会备份并更新个人桌面现有的官方 ChatGPT.lnk。只用背景时不会更改桌面图标。原文件保存在 %LOCALAPPDATA%\RedUmbrella\ChatGPT.original.lnk。
+• 右键托盘中的红伞，取消「桌面图标优先播放动画」可还原并记住你的选择。关闭或清空动画也会还原快捷方式，再启用时将沿用你的偏好。卸载时会尝试还原。桌面图标缺失或无法识别时，红伞不会新建或覆盖其他图标。
 • 从这个桌面图标打开时，红伞先在当前屏幕工作区显示动画首帧，随即打开官方应用。两者并行，播完或跳过后显示已加载的应用。加载速度取决于电脑及网络。关闭动画或素材失效时会直接打开应用。静态图片显示 3 秒，动图播放一轮，视频按自身时长播放。
-• 开始菜单、任务栏的官方固定图标以及未启用优先播放的桌面快捷方式仍由红伞检测窗口后播放。这些入口需要红伞正在运行。
+• 从 ChatGPT 托盘图标唤回时，请保持红伞运行。窗口隐藏后红伞会预先绘制首帧。识别到官方托盘图标按下时会先显示首帧，窗口返回后接着播放。若系统未提供图标信息或点击事件，红伞会在检测到窗口恢复时显示动画，仍可能看到短暂的窗口画面。
+• 如需确保先看到动画，可右键红伞图标选「播放动画并打开 ChatGPT」，也可使用已启用优先播放的桌面图标。开始菜单和任务栏的官方固定入口仍由红伞检测到窗口后播放。
 • 播放时移动鼠标也不会显示跳过图标或进度条。点击画面或按 Esc 可以跳过。自动播放期间切换到其他应用会收起动画。最小化还原和切换焦点不会触发新的开场。
 • 点击「窗口内预览」可以随时重新试播。没有可见的 ChatGPT 主窗口时，「预览」会使用独立小窗。红伞不会代你关闭或重启 ChatGPT。
 • 若重启电脑后没有动画，请检查托盘中是否有红伞。可从开始菜单打开红伞，或在安装时勾选登录后运行。
@@ -38,11 +40,12 @@ Ctrl + O 选择文件，Tab 切换设置页，背景页支持方向键微调不�
 这是独立的本地窗口工具，与 OpenAI 无隶属关系。需另行安装受支持的 Windows 版 ChatGPT。红伞通过临时播放层显示动画，优先播放覆盖当前显示器的工作区，窗口出现后触发的动画贴合 ChatGPT 内容区，背景使用可点击穿透的独立图层，不向 ChatGPT 注入代码，不会修改客户端安装文件。网站、macOS 和手机端不适用。
 配置与日志位于 %LOCALAPPDATA%\RedUmbrella。卸载时先右键托盘图标退出红伞，再到 Windows 设置的「已安装的应用」中卸载红伞。卸载会移除本版配置和日志，保留用户素材及旧启动器备份。
 
-Red Umbrella 2.2.0 for ChatGPT desktop
+Red Umbrella 2.2.1 for ChatGPT desktop
 Use Windows 10 (1809+) or Windows 11 x64. Install the supported ChatGPT desktop app separately. This independent local companion is not affiliated with OpenAI.
 Quit any older Red Umbrella tray app before installing. On Select Destination Location, click Browse to pick an installation folder. Upgrades default to the previous path. Leave the sign-in option checked for automatic monitoring, or start Red Umbrella yourself from the Start menu. If Setup offers to restore a known old Sakura shortcut, leave it checked to avoid a second animation.
 The red umbrella illustration only appears in the settings panel. The green dot indicates a visible ChatGPT window. Both features start empty and off. Click the tray icon, select Background or Opening and drop in a local file or press Ctrl + O. Each successful selection enables only that feature. Turn it off to keep the file or use Clear to forget it. Clearing the opening also clears its five-file history. Your sources are never removed.
-Set opacity, Fill or Fit on Background. GIF, animated WebP and video loop silently. For Opening, click Done to play in the current ChatGPT window. Replay via Play in app, or use Preview when the client is not visible. Movie sound is opt-in. A still displays for three seconds. Animation and video play once. Playback stays free of controls on hover. Click or press Esc to skip.
-To see the animation before the app window, opt in during setup or right-click the tray icon and select Play first via desktop shortcut. This requires an existing official ChatGPT.lnk on your personal desktop. The original is saved to %LOCALAPPDATA%\RedUmbrella\ChatGPT.original.lnk. Turn off the menu item to restore it. Uninstall also attempts to restore it.
+Set opacity, Fill or Fit on Background. GIF, animated WebP and video loop silently. Done saves and closes the panel. Select Play in app or Preview for a test run. Movie sound is opt-in. A still displays for three seconds. Animation and video play once. Playback stays free of controls on hover. Click or press Esc to skip.
+Desktop priority is automatic once you enable a valid opening file. Background-only use leaves the desktop shortcut alone. This requires an existing official ChatGPT.lnk on your personal desktop. The original is saved to %LOCALAPPDATA%\RedUmbrella\ChatGPT.original.lnk. Clear Play first via desktop shortcut in the tray menu to opt out and restore the original. Uninstall also attempts to restore it.
+Keep Red Umbrella running for ChatGPT tray restores. It prepares a frame while the window is hidden. If Windows identifies the icon press in time, the frame appears before the window. Otherwise playback begins on window restore and a brief flash is possible. For guaranteed ordering use Play opening and open ChatGPT in the Red Umbrella tray menu or launch via the managed desktop shortcut.
 The desktop shortcut starts Red Umbrella if needed, shows the first frame over the current monitor's work area and immediately launches the official app in parallel. With the opening disabled or the source missing, the app launches directly. Other official shortcuts rely on a running Red Umbrella to detect the new window and play inside its bounds. Switching focus or restoring a minimized window does not replay it. The background layer is click-through. ChatGPT files are untouched.
 Use JPG, JPEG, PNG, BMP, GIF, WebP or MP4 (H.264 recommended). Other formats depend on Windows codecs. The app saves local paths, so select the file again if it moves. Exit the tray app before uninstalling in Windows Settings.
