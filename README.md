@@ -34,7 +34,7 @@ v2.2.1　·　Windows 10 1809+ / Windows 11　·　简体中文 / English
 
 | 打开方式 | 动画何时出现 |
 | --- | --- |
-| 已启用优先播放的桌面图标 | 先显示首帧，随后启动 ChatGPT。红伞未运行时也会一同启动 |
+| 已启用优先播放的桌面图标 | 先显示首帧，随后启动 ChatGPT。红伞未运行时也会一同启动。若 ChatGPT 已有窗口（含最小化），只恢复窗口，不重播动画 |
 | 红伞托盘菜单中的「播放动画并打开 ChatGPT」 | 先显示首帧，再打开或唤回 ChatGPT |
 | ChatGPT 官方托盘图标 | 窗口隐藏时预先绘制首帧。若 Windows 及时识别到图标按下，先显示首帧，否则在窗口恢复时播放，可能短暂看到聊天页面 |
 | 官方开始菜单、任务栏固定图标、未开启优先播放的桌面图标 | 红伞在托盘运行时，检测到新的 ChatGPT 主窗口进入前台后播放 |
@@ -76,7 +76,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\RedUmbrella-2.2.1-Windows-x64-Set
 ```
 
 ```text
-b60a7cbdf640546dd6b373b5f663db823bd90dccfe43ad1690bb8203ba731799
+673868723825cd4426f8b80563826a6f4d389b87b7684d916197b0c7ef426a97
 ```
 
 ## English quick start
