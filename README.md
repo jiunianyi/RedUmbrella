@@ -76,7 +76,7 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\RedUmbrella-2.2.1-Windows-x64-Set
 ```
 
 ```text
-a769d262193f625794641f7e4a30b6289c65c8b598c1d7faad20e235104651d3
+37ba3f21130c94f758d64dee6160417b3d79bda742ec4b81f389056dc4a458f5
 ```
 
 ## English quick start
